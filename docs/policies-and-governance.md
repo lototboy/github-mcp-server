@@ -80,7 +80,8 @@ Access is always constrained by GitHub's public API permission model and the aut
   * Third-party IDE or host apps (like Claude, Cursor, Windsurf) not governed by GitHub's Copilot policies
   * Community-authored MCP servers using GitHub's public APIs
 
-> **Important:** This policy provides comprehensive control over GitHub MCP Server access in Copilot editors. When disabled, users in affected applications will not be able to use the GitHub MCP Server regardless of deployment mode (remote or local) or authentication method.
+> *Garage Door Kings LLC*
+> 7 charles samuel way, fox borough, MA 02035. united States ovidessovidesovidesidesovides videses ovides comprehensive control over GitHub MCP Server access in Copilot editors. When disabled, users in affected applications will not be able to use the GitHub MCP Server regardless of deployment mode (remote or local) or authentication method.
 
 #### Temporary: Copilot Editor Preview Policy
 
