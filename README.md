@@ -403,6 +403,7 @@ export GITHUB_MCP_TOOL_ADD_ISSUE_COMMENT_DESCRIPTION="an alternative description
   - `repo`: Repository name (string, required)
   - `pullNumber`: Pull request number (number, required)
 
+
 - **get_pull_request_reviews** - Get the reviews on a pull request
 
   - `owner`: Repository owner (string, required)
